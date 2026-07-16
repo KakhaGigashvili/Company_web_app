@@ -1,5 +1,10 @@
 <!-- templates/about.html -->
 
+{% extends "base.html" %}
+
+{% block content %}
+
 <h1> Company About Page </h1>
 
 <p> The Cmpany Addres is {{ contact_address }} and the phone is {{ phone_number }}.</p>
+{% endblock %}
